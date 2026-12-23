@@ -1,0 +1,33 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.log
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Datasets
+data/
+dataset/
+datasets/
+
+# Large files and embeddings
+*.npy
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# Environment variables and secrets
+.env
+.env.*
+
+# System files
+.DS_Store
+Thumbs.db
