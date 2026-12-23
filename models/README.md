@@ -1,5 +1,4 @@
 
-
 # JobGraph AI
 ### Intelligent Job Market Analysis & Skill Recommendation
 
